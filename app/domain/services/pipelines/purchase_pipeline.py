@@ -18,7 +18,7 @@ class PurchaseValidationPipeline:
                      Awaitable[ValidationResult | None]],
                  rule_discovery: Callable[
                      [PurchaseValidationContext],
-                     Awaitable[None]],
+                     Awaitable[ValidationResult | None]],
                  rule_engine: Callable[
                      [PurchaseValidationContext],
                      Awaitable[ValidationResult]],
@@ -43,5 +43,6 @@ class PurchaseValidationPipeline:
         """
         if result := await self.catalog_resolver(ctx, data):
             return result
-        await self.rule_discovery(ctx)
+        if result := await self.rule_discovery(ctx):
+            return result
         return await self.rule_engine(ctx)

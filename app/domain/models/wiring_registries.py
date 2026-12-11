@@ -2,7 +2,10 @@ from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 
 from app.domain.models.plan_lifecycle import PlanLifecycleRequest
-from app.domain.models.validation_context import PurchaseValidationContext
+from app.domain.models.validation_context import (
+    PurchaseValidationContext,
+    RuleValidationContext,
+)
 from app.domain.models.validation_result import ValidationResult
 from app.domain.protocols.ports import Pipeline, Service
 
@@ -17,8 +20,8 @@ class ServiceRegistry:
         Awaitable[ValidationResult | None]
     ]
     rule_discovery: Callable[
-        [PurchaseValidationContext],
-        Awaitable[None]
+        [PurchaseValidationContext | RuleValidationContext],
+        Awaitable[ValidationResult | None]
     ]
     rule_engine: Callable[
         [PurchaseValidationContext],

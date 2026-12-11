@@ -24,5 +24,6 @@ class RuleValidationService:
             rule_scope_id=data.rule_scope_id,
             target_scope=data.target_scope,
             target_scope_id=data.target_scope_id,
+            operator_id=data.operator_id,
         )
         return await self.pipeline.execute(ctx, data)
