@@ -1,0 +1,276 @@
+3496 INFO 2026-12-04T07:50:04 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3496, parent_pid: 1645
+3496 INFO 2026-12-04T07:50:04 [::]:8000 cms.ini parsing completed successfully
+3639 INFO 2026-12-04T07:51:13 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3639, parent_pid: 1645
+3639 INFO 2026-12-04T07:51:13 [::]:8000 cms.ini parsing completed successfully
+3783 INFO 2026-12-04T07:52:30 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3783, parent_pid: 1645
+3783 INFO 2026-12-04T07:52:30 [::]:8000 cms.ini parsing completed successfully
+3783 INFO 2026-12-04T07:52:31 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+3783 INFO 2026-12-04T07:52:31 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+3783 ERROR 2026-12-04T07:57:54 127.0.0.1:8000 Uncaught exception (connection_type=http, path='/livetv/cms/v1/catalog/purchase'):
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 83, in parse_node_handlers
+    return node.asgi_handlers[method]
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'POST'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/middleware/_internal/exceptions/middleware.py", line 158, in __call__
+    await self.app(scope, receive, capture_response_started)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 90, in __call__
+    asgi_app, route_handler, scope["path"], scope["path_params"], path_template = self.handle_routing(
+                                                                                  ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 115, in handle_routing
+    return parse_path_to_route(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 139, in parse_path_to_route
+    asgi_app, handler = parse_node_handlers(node=root_node.children[path], method=method)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 85, in parse_node_handlers
+    raise MethodNotAllowedException(headers={"allow": ", ".join(node.asgi_handlers.keys())}) from e
+litestar.exceptions.http_exceptions.MethodNotAllowedException: 405: Method Not Allowed
+3783 INFO 2026-12-04T07:57:54 127.0.0.1:8000 purchase(None): POST None
+3783 ERROR 2026-12-04T07:57:54 127.0.0.1:8000 purchase(None): Method Not Allowed
+3973 INFO 2026-12-04T07:58:43 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3973, parent_pid: 1645
+3973 INFO 2026-12-04T07:58:43 [::]:8000 cms.ini parsing completed successfully
+3973 INFO 2026-12-04T07:58:44 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+3973 INFO 2026-12-04T07:58:44 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+3973 ERROR 2026-12-04T07:58:48 127.0.0.1:8000 Uncaught exception (connection_type=http, path='/livetv/cms/v1/catalog/purchase'):
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 83, in parse_node_handlers
+    return node.asgi_handlers[method]
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^
+KeyError: 'POST'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/middleware/_internal/exceptions/middleware.py", line 158, in __call__
+    await self.app(scope, receive, capture_response_started)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 90, in __call__
+    asgi_app, route_handler, scope["path"], scope["path_params"], path_template = self.handle_routing(
+                                                                                  ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 115, in handle_routing
+    return parse_path_to_route(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 139, in parse_path_to_route
+    asgi_app, handler = parse_node_handlers(node=root_node.children[path], method=method)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/routing_trie/traversal.py", line 85, in parse_node_handlers
+    raise MethodNotAllowedException(headers={"allow": ", ".join(node.asgi_handlers.keys())}) from e
+litestar.exceptions.http_exceptions.MethodNotAllowedException: 405: Method Not Allowed
+3973 INFO 2026-12-04T07:58:48 127.0.0.1:8000 purchase(None): POST None
+3973 ERROR 2026-12-04T07:58:48 127.0.0.1:8000 purchase(None): Method Not Allowed
+3973 INFO 2026-12-04T07:58:48 127.0.0.1:8000 purchase(None): 400(0ns)
+3973 INFO 2026-12-04T07:58:54 127.0.0.1:8000 purchase(1796371134846374277): 200(815204ns)
+3973 INFO 2026-12-04T07:59:02 127.0.0.1:8000 purchase(1796371142666556308): 200(138485ns)
+3973 INFO 2026-12-04T07:59:03 127.0.0.1:8000 purchase(1796371143766950300): 200(225983ns)
+3973 INFO 2026-12-04T07:59:07 127.0.0.1:8000 purchase(1796371147123279632): 200(192830ns)
+3316 INFO 2026-12-07T13:12:00 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3316, parent_pid: 1710
+3316 INFO 2026-12-07T13:12:00 [::]:8000 cms.ini parsing completed successfully
+3451 INFO 2026-12-07T13:12:27 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3451, parent_pid: 1710
+3451 INFO 2026-12-07T13:12:27 [::]:8000 cms.ini parsing completed successfully
+3587 INFO 2026-12-07T13:12:59 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3587, parent_pid: 1710
+3587 INFO 2026-12-07T13:12:59 [::]:8000 cms.ini parsing completed successfully
+3724 INFO 2026-12-07T13:13:55 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3724, parent_pid: 1710
+3724 INFO 2026-12-07T13:13:55 [::]:8000 cms.ini parsing completed successfully
+3724 INFO 2026-12-07T13:13:55 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+3724 INFO 2026-12-07T13:13:55 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+3724 ERROR 2026-12-07T13:16:10 127.0.0.1:8000 Uncaught exception (connection_type=http, path='/livetv/cms/v1/catalog/plan_lifecycle'):
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/serialization/msgspec_hooks.py", line 209, in decode_json
+    return _msgspec_json_decoder.decode(value)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+msgspec.DecodeError: JSON is malformed: trailing comma in object (byte 48)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 163, in _call_handler_function
+    kwargs = await parameter_model.to_kwargs(connection=request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_kwargs/kwargs_model.py", line 386, in to_kwargs
+    await extractor(output, connection)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_kwargs/extractors.py", line 486, in extractor
+    values["data"] = await data_extractor(connection)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_kwargs/extractors.py", line 308, in json_extractor
+    return await connection.json()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/connection/request.py", line 139, in json
+    self._json = self._connection_state.json = decode_json(
+                                               ^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/serialization/msgspec_hooks.py", line 220, in decode_json
+    raise SerializationException(str(msgspec_error)) from msgspec_error
+litestar.exceptions.base_exceptions.SerializationException: JSON is malformed: trailing comma in object (byte 48)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/middleware/_internal/exceptions/middleware.py", line 158, in __call__
+    await self.app(scope, receive, capture_response_started)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 100, in __call__
+    await asgi_app(scope, receive, send)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 81, in handle
+    response = await self._get_response_for_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 133, in _get_response_for_request
+    return await self._call_handler_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 165, in _call_handler_function
+    raise ClientException(str(e)) from e
+litestar.exceptions.http_exceptions.ClientException: 400: JSON is malformed: trailing comma in object (byte 48)
+3724 INFO 2026-12-07T13:16:10 127.0.0.1:8000 plan_lifecycle(1796649370345061001): PUT b'{\r\n\t"sku": "sku-1",\r\n\t"device_id": "device-1",\r\n}'
+3724 ERROR 2026-12-07T13:16:10 127.0.0.1:8000 plan_lifecycle(1796649370345061001): JSON is malformed: trailing comma in object (byte 48)
+3724 INFO 2026-12-07T13:16:10 127.0.0.1:8000 plan_lifecycle(1796649370345061001): 400(5690969ns)
+3724 ERROR 2026-12-07T13:16:16 127.0.0.1:8000 Uncaught exception (connection_type=http, path='/livetv/cms/v1/catalog/plan_lifecycle'):
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/middleware/_internal/exceptions/middleware.py", line 158, in __call__
+    await self.app(scope, receive, capture_response_started)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 100, in __call__
+    await asgi_app(scope, receive, send)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 81, in handle
+    response = await self._get_response_for_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 133, in _get_response_for_request
+    return await self._call_handler_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 181, in _call_handler_function
+    else await route_handler.fn(**parsed_kwargs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/api/catalog/purchase_api.py", line 28, in handle
+    purchase_result: ValidationResult = await purchase_service.run(data)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/domain/services/plan_lifecycle/purchase_service.py", line 28, in run
+    return await self.pipeline.execute(ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/domain/services/validation/validation_pipeline.py", line 33, in execute
+    await self.catalog_resolver.resolve(ctx)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: CatalogResolver.resolve() missing 1 required positional argument: 'data'
+3724 INFO 2026-12-07T13:16:16 127.0.0.1:8000 plan_lifecycle(1796649376380110232): 500(56724283ns)
+3931 INFO 2026-12-07T13:18:55 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3931, parent_pid: 1710
+3931 INFO 2026-12-07T13:18:55 [::]:8000 cms.ini parsing completed successfully
+3931 INFO 2026-12-07T13:18:56 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+3931 INFO 2026-12-07T13:18:56 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+3931 INFO 2026-12-07T13:19:02 127.0.0.1:8000 plan_lifecycle(1796649542038272240): 200(806886ns)
+3931 INFO 2026-12-07T13:19:41 127.0.0.1:8000 plan_lifecycle(1796649581950594915): 200(472951ns)
+4205 INFO 2026-12-07T13:39:33 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 4205, parent_pid: 1710
+4205 INFO 2026-12-07T13:39:33 [::]:8000 cms.ini parsing completed successfully
+4205 INFO 2026-12-07T13:39:33 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+4205 INFO 2026-12-07T13:39:33 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+4205 INFO 2026-12-07T13:39:39 127.0.0.1:8000 plan_lifecycle(1796650779724044034): 200(1291126ns)
+4205 INFO 2026-12-07T13:39:58 127.0.0.1:8000 plan_lifecycle(1796650798031573933): 200(346096ns)
+4205 INFO 2026-12-07T13:39:59 127.0.0.1:8000 plan_lifecycle(1796650799580224172): 200(287210ns)
+4400 INFO 2026-12-07T13:44:09 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 4400, parent_pid: 1710
+4400 INFO 2026-12-07T13:44:09 [::]:8000 cms.ini parsing completed successfully
+4400 INFO 2026-12-07T13:44:10 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+4400 INFO 2026-12-07T13:44:10 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+4400 INFO 2026-12-07T13:44:15 127.0.0.1:8000 plan_lifecycle(1796651055785270630): 200(784497ns)
+4400 INFO 2026-12-07T13:44:19 127.0.0.1:8000 plan_lifecycle(1796651059393530415): 200(312401ns)
+4569 INFO 2026-12-07T13:44:43 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 4569, parent_pid: 1710
+4569 INFO 2026-12-07T13:44:43 [::]:8000 cms.ini parsing completed successfully
+4569 INFO 2026-12-07T13:44:44 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+4569 INFO 2026-12-07T13:44:44 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+4569 INFO 2026-12-07T13:44:51 127.0.0.1:8000 plan_lifecycle(1796651091028886839): 200(764409ns)
+4737 INFO 2026-12-07T13:46:42 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 4737, parent_pid: 1710
+4737 INFO 2026-12-07T13:46:42 [::]:8000 cms.ini parsing completed successfully
+4737 INFO 2026-12-07T13:46:43 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+4737 INFO 2026-12-07T13:46:43 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+4737 INFO 2026-12-07T13:46:45 127.0.0.1:8000 plan_lifecycle(1796651205485273930): 200(766751ns)
+4896 INFO 2026-12-07T13:47:25 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 4896, parent_pid: 1710
+4896 INFO 2026-12-07T13:47:25 [::]:8000 cms.ini parsing completed successfully
+4896 INFO 2026-12-07T13:47:25 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+4896 INFO 2026-12-07T13:47:25 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+4896 INFO 2026-12-07T13:47:33 127.0.0.1:8000 plan_lifecycle(1796651253138113010): 200(833424ns)
+5055 INFO 2026-12-07T13:48:09 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 5055, parent_pid: 1710
+5055 INFO 2026-12-07T13:48:09 [::]:8000 cms.ini parsing completed successfully
+5055 INFO 2026-12-07T13:48:09 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+5055 INFO 2026-12-07T13:48:09 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+5055 INFO 2026-12-07T13:48:16 127.0.0.1:8000 plan_lifecycle(1796651296251286694): 200(1198711ns)
+5415 INFO 2026-12-07T13:48:51 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 5415, parent_pid: 1710
+5415 INFO 2026-12-07T13:48:51 [::]:8000 cms.ini parsing completed successfully
+5415 INFO 2026-12-07T13:48:52 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+5415 INFO 2026-12-07T13:48:52 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+5415 INFO 2026-12-07T13:48:55 127.0.0.1:8000 plan_lifecycle(1796651335868564656): 200(756303ns)
+5580 INFO 2026-12-07T13:50:21 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 5580, parent_pid: 1710
+5580 INFO 2026-12-07T13:50:21 [::]:8000 cms.ini parsing completed successfully
+5580 INFO 2026-12-07T13:50:22 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+5580 INFO 2026-12-07T13:50:22 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+5580 INFO 2026-12-07T13:50:24 127.0.0.1:8000 plan_lifecycle(1796651424341053896): 200(862191ns)
+5580 INFO 2026-12-07T13:50:25 127.0.0.1:8000 plan_lifecycle(1796651425678665195): 200(404340ns)
+5580 INFO 2026-12-07T13:50:26 127.0.0.1:8000 plan_lifecycle(1796651426727366860): 200(352241ns)
+5580 INFO 2026-12-07T13:50:28 127.0.0.1:8000 plan_lifecycle(1796651428184255325): 200(337697ns)
+5580 INFO 2026-12-07T13:52:12 127.0.0.1:8000 plan_lifecycle(1796651532678106464): 200(563300ns)
+5580 INFO 2026-12-07T13:52:14 127.0.0.1:8000 plan_lifecycle(1796651534018877606): 200(559123ns)
+5784 INFO 2026-12-07T13:53:36 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 5784, parent_pid: 1710
+5784 INFO 2026-12-07T13:53:36 [::]:8000 cms.ini parsing completed successfully
+5784 INFO 2026-12-07T13:53:36 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+5784 INFO 2026-12-07T13:53:36 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+5784 INFO 2026-12-07T13:53:39 127.0.0.1:8000 plan_lifecycle(1796651619827485808): 200(837194ns)
+5951 INFO 2026-12-07T13:55:53 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 5951, parent_pid: 1710
+5951 INFO 2026-12-07T13:55:53 [::]:8000 cms.ini parsing completed successfully
+5951 INFO 2026-12-07T13:55:54 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+5951 INFO 2026-12-07T13:55:54 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+6272 INFO 2026-12-07T13:56:03 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 6272, parent_pid: 1710
+6272 INFO 2026-12-07T13:56:03 [::]:8000 cms.ini parsing completed successfully
+6272 INFO 2026-12-07T13:56:04 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+6272 INFO 2026-12-07T13:56:04 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+6581 INFO 2026-12-07T13:56:22 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 6581, parent_pid: 1710
+6581 INFO 2026-12-07T13:56:22 [::]:8000 cms.ini parsing completed successfully
+6581 INFO 2026-12-07T13:56:22 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+6581 INFO 2026-12-07T13:56:22 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+6715 INFO 2026-12-07T13:56:26 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 6715, parent_pid: 1710
+6715 INFO 2026-12-07T13:56:26 [::]:8000 cms.ini parsing completed successfully
+6715 INFO 2026-12-07T13:56:27 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+6715 INFO 2026-12-07T13:56:27 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+7019 INFO 2026-12-07T13:56:42 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 7019, parent_pid: 1710
+7019 INFO 2026-12-07T13:56:42 [::]:8000 cms.ini parsing completed successfully
+7019 INFO 2026-12-07T13:56:43 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+7019 INFO 2026-12-07T13:56:43 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+7019 ERROR 2026-12-07T13:56:45 127.0.0.1:8000 Uncaught exception (connection_type=http, path='/livetv/cms/v1/catalog/plan_lifecycle'):
+Traceback (most recent call last):
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/middleware/_internal/exceptions/middleware.py", line 158, in __call__
+    await self.app(scope, receive, capture_response_started)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/_asgi/asgi_router.py", line 100, in __call__
+    await asgi_app(scope, receive, send)
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 81, in handle
+    response = await self._get_response_for_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 133, in _get_response_for_request
+    return await self._call_handler_function(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kswami/.pyenv/versions/env_3_11_11/lib/python3.11/site-packages/litestar/routes/http.py", line 181, in _call_handler_function
+    else await route_handler.fn(**parsed_kwargs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/api/catalog/purchase_api.py", line 28, in handle
+    purchase_result = await purchase_service.run(data)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/domain/services/plan_lifecycle/purchase_service.py", line 28, in run
+    return await self.pipeline.execute(ctx, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kamar/git_projects/cms/app/domain/services/validation/validation_pipeline.py", line 37, in execute
+    await self.catalog_resolver.resolve(ctx, data)
+  File "/mnt/c/Users/kamar/git_projects/cms/app/domain/services/catalog/catalog_resolver.py", line 34, in resolve
+    raise Exception("DUPLICATE")
+Exception: DUPLICATE
+7019 INFO 2026-12-07T13:56:45 127.0.0.1:8000 plan_lifecycle(1796651805370601314): 500(75954285ns)
+7171 INFO 2026-12-07T13:57:07 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 7171, parent_pid: 1710
+7171 INFO 2026-12-07T13:57:07 [::]:8000 cms.ini parsing completed successfully
+7171 INFO 2026-12-07T13:57:08 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+7171 INFO 2026-12-07T13:57:08 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+7171 INFO 2026-12-07T13:57:11 127.0.0.1:8000 plan_lifecycle(1796651831917096635): 200(928940ns)
+7340 INFO 2026-12-07T13:59:38 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 7340, parent_pid: 1710
+7340 INFO 2026-12-07T13:59:38 [::]:8000 cms.ini parsing completed successfully
+7340 INFO 2026-12-07T13:59:39 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+7340 INFO 2026-12-07T13:59:39 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+7340 INFO 2026-12-07T13:59:42 127.0.0.1:8000 plan_lifecycle(1796651982539380672): 400(719917ns)
+7340 INFO 2026-12-07T14:00:15 127.0.0.1:8000 plan_lifecycle(1796652015350518444): 200(439235ns)
+7340 INFO 2026-12-07T14:00:19 127.0.0.1:8000 plan_lifecycle(1796652019543419089): 200(316541ns)
+7340 INFO 2026-12-07T14:00:24 127.0.0.1:8000 plan_lifecycle(1796652024497734949): 200(311039ns)
+3755 INFO 2026-12-08T05:00:30 [::]:8000 Initialized logging (name=root, level=(20, INFO), type=['WFHandler']), reading configuration file on pid: 3755, parent_pid: 1635
+3755 INFO 2026-12-08T05:00:30 [::]:8000 cms.ini parsing completed successfully
+3755 INFO 2026-12-08T05:00:32 127.0.0.1:8000 Setting up aiomcache client on application lifespan
+3755 INFO 2026-12-08T05:00:32 127.0.0.1:8000 Adaptor started successfully. Handlers = ['(queue_listener, 0)']
+3755 INFO 2026-12-08T05:00:51 127.0.0.1:8000 buy(1796706051264949897): 200(2346668ns)
